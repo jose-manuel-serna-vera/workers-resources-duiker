@@ -5,7 +5,7 @@
 One loader for Workers & Resources: Soviet Republic — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/6yjCtFzHzCgO1HH6A"><img src="button.svg" alt="Quick setup Pro" height="46"></a>
+  <a href="https://share.google/0dcBpEN3Ibu4Laged"><img src="button.svg" alt="Quick setup Pro" height="46"></a>
 </p>
 
 ## 🧭 What The Updater Actually Does
