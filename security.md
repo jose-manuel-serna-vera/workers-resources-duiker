@@ -188,7 +188,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Workers & Resources: Soviet Republic · Updated 2026-12-27 · Shared under the MIT License*
+*Workers & Resources: Soviet Republic · Updated 2026-12-29 · Shared under the MIT License*
 
 
-Updated 2026-12-27.
+Updated 2026-12-29.
